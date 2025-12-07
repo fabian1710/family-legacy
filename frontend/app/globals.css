@@ -1,0 +1,143 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme {
+  --color-border: hsl(var(--border));
+  --color-input: hsl(var(--input));
+  --color-ring: hsl(var(--ring));
+  --color-background: hsl(var(--background));
+  --color-foreground: hsl(var(--foreground));
+  --color-primary: hsl(var(--primary));
+  --color-primary-foreground: hsl(var(--primary-foreground));
+  --color-secondary: hsl(var(--secondary));
+  --color-secondary-foreground: hsl(var(--secondary-foreground));
+  --color-destructive: hsl(var(--destructive));
+  --color-destructive-foreground: hsl(var(--destructive-foreground));
+  --color-muted: hsl(var(--muted));
+  --color-muted-foreground: hsl(var(--muted-foreground));
+  --color-accent: hsl(var(--accent));
+  --color-accent-foreground: hsl(var(--accent-foreground));
+  --color-popover: hsl(var(--popover));
+  --color-popover-foreground: hsl(var(--popover-foreground));
+  --color-card: hsl(var(--card));
+  --color-card-foreground: hsl(var(--card-foreground));
+  --radius-lg: var(--radius);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-sm: calc(var(--radius) - 4px);
+
+  /* Custom Fonts */
+  --font-serif: var(--font-playfair-display);
+  --font-sans: var(--font-inter);
+}
+
+@layer base {
+  :root {
+    /* Warm Nostalgic Palette */
+    --background: 48 33% 98%;
+    /* #FDFCF8 Cream */
+    --foreground: 33 8% 16%;
+    /* #2D2A26 Soft Charcoal */
+
+    --card: 48 24% 93%;
+    /* #F2F0E9 Aged Paper */
+    --card-foreground: 33 8% 16%;
+
+    --popover: 48 33% 98%;
+    --popover-foreground: 33 8% 16%;
+
+    --primary: 30 34% 49%;
+    /* #A67C52 Sepia */
+    --primary-foreground: 48 33% 98%;
+
+    --secondary: 75 26% 48%;
+    /* #8A9A5B Dried Sage */
+    --secondary-foreground: 48 33% 98%;
+
+    --muted: 33 6% 90%;
+    /* Light Grey/Beige for muted backgrounds */
+    --muted-foreground: 33 6% 40%;
+    /* #6B665F Graphite */
+
+    --accent: 6 38% 85%;
+    /* Faded Rose tint */
+    --accent-foreground: 33 8% 16%;
+
+    --destructive: 0 60% 50%;
+    --destructive-foreground: 48 33% 98%;
+
+    --border: 45 24% 87%;
+    /* #E6E2D6 Subtle crease */
+    --input: 45 24% 87%;
+    --ring: 30 34% 49%;
+
+    --radius: 0.75rem;
+    /* Softer corners for paper feel */
+  }
+
+  .dark {
+    /* Dark mode adaptation - Dark Sepia/Slate */
+    --background: 30 10% 10%;
+    --foreground: 48 20% 90%;
+    --card: 30 10% 13%;
+    --card-foreground: 48 20% 90%;
+    --popover: 30 10% 10%;
+    --popover-foreground: 48 20% 90%;
+    --primary: 30 34% 49%;
+    --primary-foreground: 48 33% 98%;
+    --secondary: 75 20% 40%;
+    --secondary-foreground: 48 33% 98%;
+    --muted: 30 10% 15%;
+    --muted-foreground: 48 10% 60%;
+    --accent: 30 10% 20%;
+    --accent-foreground: 48 20% 90%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 48 20% 90%;
+    --border: 30 10% 20%;
+    --input: 30 10% 20%;
+    --ring: 30 34% 49%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-serif;
+  }
+}
+
+/* Noise Texture */
+.bg-noise {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 50;
+  opacity: 0.08;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}

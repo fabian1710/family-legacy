@@ -1,0 +1,42 @@
+{
+  "Dashboard": {
+    "title": "Übersicht",
+    "startRecording": "Aufnahme starten",
+    "addMember": "Familienmitglied hinzufügen",
+    "totalRecordings": "Gesamtaufnahmen",
+    "familyMembers": "Familienmitglieder",
+    "activeProfiles": "Aktive Profile",
+    "recentActivity": "Letzte Aktivitäten",
+    "backendStatus": "Backend"
+  },
+  "Family": {
+    "title": "Stammbaum",
+    "addMember": "Mitglied hinzufügen",
+    "viewProfile": "Profil ansehen",
+    "storiesRecorded": "Geschichten aufgenommen",
+    "addMemberDialogTitle": "Familienmitglied hinzufügen",
+    "name": "Name",
+    "relation": "Beziehung",
+    "birthDate": "Geburtsdatum",
+    "birthPlace": "Geburtsort",
+    "bio": "Biografie",
+    "saveChanges": "Änderungen speichern"
+  },
+  "MemberProfile": {
+    "startNewInterview": "Neues Interview starten",
+    "biography": "Biografie",
+    "values": "Werte",
+    "timeline": "Zeitstrahl",
+    "openTopics": "Offene Themen",
+    "coreValues": "Grundwerte",
+    "lifeEvents": "Lebensereignisse",
+    "filterByMember": "Nach Familienmitglied filtern:",
+    "allMembers": "Alle Mitglieder",
+    "with": "Mit",
+    "noEvents": "Keine Ereignisse für diesen Filter gefunden.",
+    "suggestedTopics": "Vorgeschlagene Themen",
+    "startSession": "Sitzung starten",
+    "born": "Geboren",
+    "in": "in"
+  }
+}

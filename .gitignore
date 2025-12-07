@@ -16,6 +16,11 @@
 # next.js
 /.next/
 /out/
+frontend/.next/*
+frontend/out/*
+backend/.next/*
+backend/out/*
+*/node_modules/*
 
 # production
 /build

@@ -1,0 +1,42 @@
+{
+  "Dashboard": {
+    "title": "Dashboard",
+    "startRecording": "Start Recording",
+    "addMember": "Add Family Member",
+    "totalRecordings": "Total Recordings",
+    "familyMembers": "Family Members",
+    "activeProfiles": "Active profiles",
+    "recentActivity": "Recent Activity",
+    "backendStatus": "Backend"
+  },
+  "Family": {
+    "title": "Family Tree",
+    "addMember": "Add Member",
+    "viewProfile": "View Profile",
+    "storiesRecorded": "Stories Recorded",
+    "addMemberDialogTitle": "Add Family Member",
+    "name": "Name",
+    "relation": "Relation",
+    "birthDate": "Birth Date",
+    "birthPlace": "Birth Place",
+    "bio": "Bio",
+    "saveChanges": "Save changes"
+  },
+  "MemberProfile": {
+    "startNewInterview": "Start New Interview",
+    "biography": "Biography",
+    "values": "Values",
+    "timeline": "Timeline",
+    "openTopics": "Open Topics",
+    "coreValues": "Core Values",
+    "lifeEvents": "Life Events",
+    "filterByMember": "Filter by family member:",
+    "allMembers": "All Members",
+    "with": "With",
+    "noEvents": "No events found for this filter.",
+    "suggestedTopics": "Suggested Topics",
+    "startSession": "Start Session",
+    "born": "Born",
+    "in": "in"
+  }
+}
